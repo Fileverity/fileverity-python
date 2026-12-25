@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fileverity"
+version = "0.1.0"
+description = "Official Python library for the Fileverity API: AI text, image and voice detection, image verification and document fraud checks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Entogo Inc.", email = "hello@fileverity.com" }]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.25,<1"]
+keywords = ["fileverity", "ai detection", "ai text detection", "ai image detection", "deepfake detection", "ai voice detection", "document verification", "document fraud", "image forensics", "plagiarism"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Scientific/Engineering :: Image Recognition",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://fileverity.com/en/api"
+Documentation = "https://fileverity.com/en/docs"
+Repository = "https://github.com/Fileverity/fileverity-python"
+Issues = "https://github.com/Fileverity/fileverity-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fileverity"]
