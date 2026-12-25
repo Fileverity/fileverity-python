@@ -18,7 +18,7 @@ Full documentation: [fileverity.com/en/docs](https://fileverity.com/en/docs) · 
 pip install fileverity
 ```
 
-Python 3.9 or later. The only dependency is `httpx`.
+Python 3.10 or later. The only dependency is `httpx`.
 
 ## Quickstart
 

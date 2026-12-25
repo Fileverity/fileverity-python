@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Entogo Inc.", email = "hello@fileverity.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["httpx>=0.25,<1"]
 keywords = ["fileverity", "ai detection", "ai text detection", "ai image detection", "deepfake detection", "ai voice detection", "document verification", "document fraud", "image forensics", "plagiarism"]
 classifiers = [
